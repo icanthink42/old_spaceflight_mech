@@ -1,0 +1,19 @@
+{
+    "r0": [3500e3, 6805e3, 2200e3],
+    "v0": [-7.511e3, 0.357e3, 4.447e3],
+    "mu": 398600e9,
+    "planet_radius": 6378e3,
+    "orbit_color": "green",
+    "planet_color": "blue",
+    "output_parameters": ["Name", "Time", "R From Planet", "R"],
+    "time_logs": {
+    },
+    "mass": 50,
+    "burns": [
+        {
+            "force": [0, 0, 0],
+            "t0": 3000,
+            "tf": 3001
+        }
+    ]
+}
