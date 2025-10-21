@@ -23,3 +23,6 @@ class Orbit:
 
     def r(self, theta):
         return self.a * (1 - norm(self.e) ** 2) / (1 + norm(self.e) * np.cos(theta))
+
+    def r_parabolic(self, theta):
+        return np.cross(self.r0, self.v0) * (1 + np.cos(theta)) ** -1

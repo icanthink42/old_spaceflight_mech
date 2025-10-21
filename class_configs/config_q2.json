@@ -5,15 +5,11 @@
     "planet_radius": 6378e3,
     "orbit_color": "green",
     "planet_color": "blue",
-    "output_parameters": ["Name", "Time", "R From Planet", "R"],
+    "numerical_output_parameters": ["Name", "Time", "R From Planet", "R"],
+    "kepler_output_parameters": ["Name", "Apoapsis From Planet", "Periapsis From Planet", "Eccentricity", "Semi-Major Axis", "Energy"],
     "time_logs": {
     },
     "mass": 50,
     "burns": [
-        {
-            "force": [0, 0, 0],
-            "t0": 3000,
-            "tf": 3001
-        }
     ]
 }
